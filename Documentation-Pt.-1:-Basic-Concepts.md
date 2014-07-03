@@ -12,3 +12,8 @@ Now, there are also some points where Befunk differs from Befunge-98:
 - Befunk is not textual, which means the executed program does not consist of a text file, but rather of an image file. Every pixel of the image file is an instruction.
 - Befunk does not have comments, unlike Befunge-98.
 - Fingerprints, which are extensions of the Befunge-98 language, are not implemented in Befunk.
+
+
+To read more about Befunk, go here:
+
+[Documentation Part 2: Image File Reading](https://github.com/TieSoul/Befunk/wiki/Documentation-Pt.-2:-Image-File-Reading)
