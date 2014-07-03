@@ -6,3 +6,7 @@ Then, it makes a two-dimensional array that contains the Funk value (R%10*100 + 
 
 Every Befunk instruction is mapped to one of those Funk values. 
 This makes it possible to hide a Befunk program inside a photograph or illustration, with barely any noticable difference.
+
+To find out what all the instructions do, go here:
+
+[Documentation Part 3: Instruction List](https://github.com/TieSoul/Befunk/wiki/Documentation-Pt.-3:-Instruction-List)
