@@ -1,3 +1,5 @@
+The documentation assumes you already know about Befunge-98.
+
 This language is heavily based off Befunge-98, and thus, it has a lot of similarities:
 
 - A stack of stacks called the stack stack functions as the main form of memory.
