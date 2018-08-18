@@ -1,4 +1,4 @@
-As mentioned before, Befunk uses .PNG image files as programs.
+As mentioned before, Befunk uses .PNG  image files as programs.
 It accomplishes this with a few simple steps:
 
 First, it reads the RGB value of every pixel in the .PNG file.
